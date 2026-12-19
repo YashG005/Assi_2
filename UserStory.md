@@ -1,4 +1,4 @@
 # Assi_2
 
-User Story & Acceptance Criteria
+User Story and Acceptance Criteria
 
